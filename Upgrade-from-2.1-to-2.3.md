@@ -1,4 +1,4 @@
-To upgrade from v2.1 you need to first upgrade from version 2.1 to 2.2 and then from version 2.2 to 2.3
+To upgrade from v2.1 you need to first upgrade from version 2.1 to 2.2 and then from version 2.2 to 2.3.
 
 [[Upgrade from 2.1 to 2.2]]
 
