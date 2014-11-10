@@ -1,4 +1,4 @@
-# Welcome to the codebrag wiki!
+# Welcome to the Codebrag wiki!
 
 ### [[Installation]]
 
