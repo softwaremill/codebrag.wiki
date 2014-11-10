@@ -8,7 +8,7 @@ In order to upgrade from Codebrag 2.2 to 2.3 you need to:
 
 **Note:** Commands bellow assume you are on Linux.
 
-# Step 1. Download and unpack
+## Step 1. Download and unpack
 Download the new package, unpack (keep the old installation):
 ```
 wget http://codebrag.com/latest/codebrag.zip
@@ -16,7 +16,7 @@ unzip codebrag.zip
 ```
 That should create directory `codebrag-2.3`.
 
-# Step 2. Copy 'data' and 'repos' directories and your codebrag.conf file
+## Step 2. Copy 'data' and 'repos' directories and your codebrag.conf file
 
 Stop the old Codebrag:
 ```
@@ -32,7 +32,7 @@ cp <old codebrag>/codebrag.conf codebrag-2.3
 
 repos directory should now contain clone of your repository. Please, do not clone additional repositories yet.
 
-# Step 3. Run upgrade script
+## Step 3. Run upgrade script
 
 > **Watched branches**
 >
