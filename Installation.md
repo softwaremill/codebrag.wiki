@@ -121,12 +121,12 @@ First user registered gets **"Admin"** rights and is allowed to invite others an
 #### Other users
 Invite members of your team to join Codebrag by choosing the "Invite team members" link from the menu and manage existing uses by clicking "Manage users".
 
-![Invite members]()
+![Invite members](http://documentation.codebrag.com/download/attachments/1638405/user_mgmt.png?version=1&modificationDate=1403851658163&api=v2)
 
 ### Configure watched branches 
 Since version 2.3 Codebrag lets you configure **watched branches**, i.e. the branches for which you want to receive notifications.
 
-![Watched branches setup after registration]()
+![Watched branches setup after registration](http://documentation.codebrag.com/download/attachments/1638530/image2014-10-24%2012%3A2%3A55.png?version=1&modificationDate=1414144975097&api=v2)
 
 After a user (either the first one or an invited one) registers their account, they will be asked to configure watched branches for every repository.
 
@@ -134,7 +134,7 @@ To watch or unwatch a branch, click on the bell icon next to the branch name. In
 
 The watched branches can also be configured later on, in a similar manner, from the branches dropdown list:
 
-![Watched branches setup]()
+![Watched branches setup](http://documentation.codebrag.com/download/attachments/1638530/image2014-10-24%2012%3A15%3A4.png?version=1&modificationDate=1414145704265&api=v2)
 
 That's it!
 
