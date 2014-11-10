@@ -1,8 +1,8 @@
 To install Codebrag follow these 3 steps:
 
-1. [Clone your repository (git or svn) into repos directory](#step-1)
-2. [Edit codebrag.conf for custom settings](#step-2)
-3. [Run Codebrag!](#step-3)
+1. [Clone your repository (git or svn) into repos directory](#step-1-clone-your-repository)
+2. [Edit codebrag.conf for custom settings](#step-2-edit-codebragconf)
+3. [Run Codebrag!](#step-3-running-codebrag)
 
 # Prerequisites
 Codebrag requires Java 1.7 installed.
@@ -27,7 +27,7 @@ wget http://codebrag.com/latest/codebrag.zip
 unzip codebrag.zip
 ```
 
-## <a name="step-1"></a>Step 1. Clone your repository
+## Step 1. Clone your repository
 Since version 2.2 Codebrag supports reviewing code from multiple Git or SVN repositories. Both standalone and in the cloud (e.g. Github, Bitbucket) repositories are supported. SVN repositories are supported with help of git-svn.
 
 ### Repository clone
@@ -50,7 +50,7 @@ git svn clone http://yourcompany.com/path/to/svn/project-abc project-abc     # U
 >
 > Yes, Codebrag requires separate repository clone to automatically synchronise commits.
  
-## <a name="step-2"></a>Step 2. Edit 'codebrag.conf'
+## Step 2. Edit 'codebrag.conf'
 
 ### Repository authentication
 
@@ -84,7 +84,7 @@ If you want to use email notifications or send invitations from Codebrag, you ne
 
 All other settings, like port on which Codebrag starts and storage directories are optional and usually you do not need to change them. See [[sample codebrag.conf|Sample codebrag.conf]] for details.
  
-## <a name="step-3"/></a>Step 3. Running Codebrag
+## Step 3. Running Codebrag
 
 ### Start Codebrag
 To start Codebrag execute:
