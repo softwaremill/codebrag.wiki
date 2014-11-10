@@ -112,7 +112,7 @@ To stop Codebrag execute:
 #### First user
 As the first user who accesses Codebrag after installation you will be asked to register an account.
 
-![](https://drive.google.com/open?id=0BwPkrnWb2V16TnZoTUt4YkdOWTQ&authuser=1)
+![Registration screen]()
 
 Either the email address or the name provided have to match corresponding fields in `git log` in order to match commits with a given user.
 
@@ -121,14 +121,20 @@ First user registered gets **"Admin"** rights and is allowed to invite others an
 #### Other users
 Invite members of your team to join Codebrag by choosing the "Invite team members" link from the menu and manage existing uses by clicking "Manage users".
 
+![Invite members]()
+
 ### Configure watched branches 
 Since version 2.3 Codebrag lets you configure **watched branches**, i.e. the branches for which you want to receive notifications.
+
+![Watched branches setup after registration]()
 
 After a user (either the first one or an invited one) registers their account, they will be asked to configure watched branches for every repository.
 
 To watch or unwatch a branch, click on the bell icon next to the branch name. In the example above, the user has chosen to watch the **jdd** branch (indicated by the filled bell icon) in the **vote-counter** repository, but not to watch the **master** branch (indicated by an empty bell icon).
 
 The watched branches can also be configured later on, in a similar manner, from the branches dropdown list:
+
+![Watched branches setup]()
 
 That's it!
 
