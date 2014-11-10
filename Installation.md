@@ -133,9 +133,3 @@ To watch or unwatch a branch, click on the bell icon next to the branch name. In
 The watched branches can also be configured later on, in a similar manner, from the branches dropdown list:
 
 ![Watched branches setup](http://documentation.codebrag.com/download/attachments/1638530/image2014-10-24%2012%3A15%3A4.png?version=1&modificationDate=1414145704265&api=v2)
-
-That's it!
-
-**Do drop us a line at ask@codebrag.com if you find an issue, or just want to share a thought or ask a question**.
-
-We hope you and your team will enjoy doing code reviews with Codebrag!
