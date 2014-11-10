@@ -112,7 +112,7 @@ To stop Codebrag execute:
 #### First user
 As the first user who accesses Codebrag after installation you will be asked to register an account.
 
-![Registration screen]()
+![Registration screen](http://documentation.codebrag.com/download/thumbnails/1015855/2014-02-18_1217.png?version=1&modificationDate=1392722282217&api=v2)
 
 Either the email address or the name provided have to match corresponding fields in `git log` in order to match commits with a given user.
 
