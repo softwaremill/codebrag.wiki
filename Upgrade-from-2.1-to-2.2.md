@@ -11,7 +11,7 @@ In order to upgrade from Codebrag 2.1 to 2.2 you need to:
 ## Step 1. Download and unpack
 Download the new package, unpack (keep the old installation):
 ```
-wget http://codebrag.com/latest/codebrag.zip
+wget https://s3-eu-west-1.amazonaws.com/codebrag-dist/v2.2/codebrag-2.2.zip
 unzip codebrag.zip
 ```
 That should create directory `codebrag-2.2`.
