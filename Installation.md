@@ -5,7 +5,9 @@ To install Codebrag follow these 3 steps:
 3. [Run Codebrag!](#step-3-running-codebrag)
 
 # Prerequisites
-Codebrag requires Java 1.7 installed.
+Codebrag requires Java 7 installed.
+
+**Warning: Codebrag will not (yet :) ) work with Java 8!**
 
 For Linux, we recommend you to [install Java from OpenJDK package](http://openjdk.java.net/install/).
 
