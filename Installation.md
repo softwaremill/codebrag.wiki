@@ -48,6 +48,8 @@ git svn clone http://yourcompany.com/path/to/svn/project-abc project-abc     # U
 ```
 **Note:** You need Git version 1.7 or higher to perform git svn command. [Download here](http://git-scm.com/) or install package for your server's OS.
 
+**Note:** If you want to checkout only the lastest revision of your SVN repo, you can do it by using `--revision=HEAD` argument of `git svn clone` command. Please, find more information about `git svn clone` [in the docs](http://git-scm.com/docs/git-svn).
+
 > *Q: Do I need to clone my repository if I have the source code cloned already, in a different directory?*
 >
 > Yes, Codebrag requires separate repository clone to automatically synchronise commits.
